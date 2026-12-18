@@ -1,0 +1,9 @@
+{
+  "name": "ms-city-online",
+  "version": "2.0.0",
+  "description": "MS City online game server (accounts, 6 rooms, vehicles/passengers, admin)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0", "pg": "^8.13.0" }
+}

@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: ms-city
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: SECRET
+        generateValue: true
+      - key: ADMIN_PASSWORD
+        sync: false        # رمز پنل مدیریت را خودت موقع ساخت سرویس وارد کن
+      - key: DATABASE_URL
+        sync: false        # آدرس Postgres (Neon / Supabase / Render) برای ذخیره دائمی
+      - key: VIP_EMAILS
+        value: vipfriends@gmail.com,misaghseifoddin92@gmail.com
+      - key: GOOGLE_CLIENT_ID
+        sync: false        # اختیاری: ورود با گوگل
